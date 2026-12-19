@@ -7,7 +7,7 @@
 
 <!-- Typing Tagline -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+Reliable+Full+Stack+%26+AI-Driven+Web+Apps+%F0%9F%9A%80;B.Tech+IT+%7C+Java%2C+React.js%2C+Node.js+%26+SQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Building+Reliable+Full+Stack+%26+AI-Driven+Web+Apps+%F0%9F%9A%80;B.Tech+IT+%7C+Java%2C+React.js%2C+Node.js+%26+SQL" alt="Typing SVG" />
 </a>
 
 <br />
